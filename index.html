@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Permiso Picnic</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700&family=Pacifico&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="container" id="main-container">
+        <div class="card" id="question-card">
+            <h1>¿Le darías el permiso a Cami y el aval a mí para salir el lunes festivo que viene a un picnic?</h1>
+            <p class="subtitle">(Donde fuimos la otra vez Cami y yo)</p>
+            <div class="buttons">
+                <button id="btn-yes" class="btn primary">¡Sí, claro!</button>
+                <button id="btn-no" class="btn secondary">No</button>
+            </div>
+        </div>
+
+        <div class="card hidden" id="no-card">
+            <h2>¡Aaaah! ¡Nos caemos!</h2>
+            <img src="falling_cliff.png" alt="Cayendo por un acantilado" class="sticker slide-down" />
+            <p>¡Lo intente cami</p>
+            <button id="btn-retry" class="btn primary mt">Mejor digo que Sí</button>
+        </div>
+
+        <div class="card hidden" id="yes-card">
+            <h2 class="success-title">¡Gracias! 🎉</h2>
+            <div class="img-wrapper">
+                <img src="happy_picnic.png.jpeg" alt="Felices en el picnic" class="photo pop-in" />
+            </div>
+            <p class="ps-text">Posdata Cami: ¡Conseguí el permiso! 😎</p>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+
+</html>
